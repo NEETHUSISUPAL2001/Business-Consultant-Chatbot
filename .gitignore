@@ -1,20 +1,36 @@
-venv/
+# Python cache
 __pycache__/
 *.pyc
-.env
-staticfiles/
 
-# AI / model files
-models/
-offline_llama/
+# Virtual environment
+venv/
+env/
+.venv/
 
-# Python cache
-*.pyo
-*.pyd
-.pytest_cache/
+# Node modules
+node_modules/
 
-# OS files
-.DS_Store
-Thumbs.db
-
+# AI / ML models
+*.gguf
+*.bin
 *.pt
+*.pth
+*.safetensors
+models/
+
+# PyTorch / compiled libs
+*.dll
+*.lib
+*.pyd
+
+# Build/cache
+build/
+dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files
+.env

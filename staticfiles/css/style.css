@@ -1,0 +1,62 @@
+/* Responsive Modern Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ffe4e1);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.chat-container {
+    background: white;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: #a20055;
+}
+.chat-box {
+    flex: 1;
+    overflow-y: auto;
+    max-height: 300px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fafafa;
+    margin: 15px 0;
+}
+.message { margin: 5px 0; }
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+} 
+button {
+    background: #7a007a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover { background: #600060; }
+.footer {
+    font-size: 12px;
+    text-align: center;
+    color: #999;
+    margin-top: 10px;
+}
