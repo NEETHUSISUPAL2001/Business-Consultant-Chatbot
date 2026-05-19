@@ -1,0 +1,95 @@
+/* Responsive Modern Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ffe4e1);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.chat-container {
+    background: white;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: #a20055;
+}
+.chat-box {
+    border: 1px solid #ccc;
+    padding: 15px;
+    height: 300px;
+    overflow-y: auto;
+    background-color: #fdfdfd;
+    margin-bottom: 15px;
+    text-align: left;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+    display: inline-block;
+    word-wrap: break-word;
+}
+
+/* Bot message (left) */
+.message.user {
+    text-align: right;
+    background-color: #e6ccff; /* light purple */
+    border-radius: 12px;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+    max-width: 80%;
+}
+
+.message.bot {
+    text-align: left;
+    background-color: #ffd6d6; /* light pink */
+    border-radius: 12px;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+    max-width: 80%;
+}
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+} 
+button {
+    background: #7a007a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover { background: #600060; }
+.footer {
+    font-size: 12px;
+    text-align: center;
+    color: #999;
+    margin-top: 10px;
+}

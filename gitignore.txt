@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+staticfiles/
+
+# AI / model files
+models/
+offline_llama/
+
+# Python cache
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

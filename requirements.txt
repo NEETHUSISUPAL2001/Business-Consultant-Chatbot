@@ -1,0 +1,18 @@
+
+# python -m spacy download en_core_web_sm
+
+torch
+torchvision
+torchaudio
+transformers
+sentence-transformers
+scikit-learn
+numpy
+scipy
+fuzzywuzzy[speedup]
+gpt4all
+pymongo
+Django==4.2
+pandas
+python-dotenv
+tqdm
